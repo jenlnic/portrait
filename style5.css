@@ -1,0 +1,405 @@
+.tag1 {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    right: 0;
+    top: 70px;
+    margin: 2px;
+}
+
+.tag2 {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    right: 0;
+    top: 125px;
+    margin: 2px;
+}
+
+.tag3 {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    right: 0;
+    top: 180px;
+    margin: 2px;
+}
+
+.tag4 {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(29, 146, 255);
+    position: absolute;
+    right: 0;
+    top: 235px;
+    margin: 2px;
+}
+
+.tag5 {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    right: 0;
+    top: 290px;
+    margin: 2px;
+}
+
+.top1 {
+    width: 130px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    border: 3px solid rgb(29, 146, 255);
+    position: absolute;
+    right: 100;
+    margin: 2px;
+}
+
+.top2 {
+    width: 130px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 139px;
+    margin: 2px;
+}
+
+.top3 {
+    width: 130px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 273px;
+    margin: 2px;
+}
+
+.top4 {
+    width: 130px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 408px;
+    margin: 2px;
+}
+
+.top5 {
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    right: 0px;
+    margin: 4px;
+}
+
+.trend1 {
+    width: 330px;
+    height: 150px;
+    background-color: rgb(141, 141, 3);
+    position: absolute;
+    left: 18px;
+    top: 70px;
+    margin: 2px;
+}
+
+.trendnum1 {
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trendtitle1 {
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 40px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trend2 {
+    width: 330px;
+    height: 150px;
+    background-color: rgb(152, 0, 0);
+    position: absolute;
+    right: 18px;
+    top: 70px;
+    margin: 2px;
+}
+
+.trendnum2 {
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trendtitle2 {
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 40px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trend3 {
+    width: 330px;
+    height: 150px;
+    background-color: rgb(156, 101, 0);
+    position: absolute;
+    left: 18px;
+    top: 245px;
+    margin: 2px;
+}
+
+.trendnum3 {
+    width: 30px;
+    height: 30px;
+    background-color: orange;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trendtitle3 {
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 40px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trend4 {
+    width: 330px;
+    height: 150px;
+    background-color: purple;
+    position: absolute;
+    right: 18px;
+    top: 245px;
+    margin: 2px;
+}
+
+.trendnum4 {
+    width: 30px;
+    height: 30px;
+    background-color: rgb(190, 7, 190);
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    margin: 2px;
+}
+
+.trendtitle4 {
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 40px;
+    top: 0px;
+    margin: 2px;
+}
+
+.post1 {
+    width: 330px;
+    height: 310px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 18px;
+    bottom: 0px;
+    margin: 2px;
+}
+
+.posttitle1 {
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    margin: 2px;
+}
+
+.postpic1 {
+    width: 280px;
+    height: 240px;
+    background-color: rgb(66, 134, 78);
+    position: absolute;
+    left: 20px;
+    bottom: 0px;
+    margin: 2px;
+}
+
+.post2 {
+    width: 330px;
+    height: 310px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    right: 18px;
+    bottom: 0px;
+    margin: 2px;
+}
+
+.posttitle2 {
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    margin: 2px;
+}
+
+.postpic2 {
+    width: 280px;
+    height: 240px;
+    background-color: rgb(221, 86, 53);
+    position: absolute;
+    left: 20px;
+    bottom: 0px;
+    margin: 2px;
+}
+
+.blog1 {
+    width: 260px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 0px;
+    top: 70px;
+    margin: 2px;
+}
+
+.blogtitle {
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 0px;
+    top: 10px;
+    margin: 2px;
+}
+
+.blog2 {
+    width: 260px;
+    height: 200px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 0px;
+    top: 123px;
+    margin: 2px;
+}
+
+.user1 {
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    margin: 2px;
+}
+
+.follow1 {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(29, 146, 255);
+    position: absolute;
+    right: 8px;
+    top: 10px;
+    margin: 2px;
+}
+
+.user2 {
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 8px;
+    top: 60px;
+    margin: 2px;
+}
+
+.follow2 {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(29, 146, 255);
+    position: absolute;
+    right: 8px;
+    top: 60px;
+    margin: 2px;
+}
+
+.user3 {
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 8px;
+    bottom: 60px;
+    margin: 2px;
+}
+
+.follow3 {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(29, 146, 255);
+    position: absolute;
+    right: 8px;
+    bottom: 60px;
+    margin: 2px;
+}
+
+.user4 {
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 8px;
+    bottom: 10px;
+    margin: 2px;
+}
+
+.follow4 {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(29, 146, 255);
+    position: absolute;
+    right: 8px;
+    bottom: 10px;
+    margin: 2px;
+}
+
+.blog3 {
+    width: 260px;
+    height: 50px;
+    background-color: rgb(109, 109, 109);
+    position: absolute;
+    left: 0px;
+    top: 325px;
+    margin: 2px;
+}
+
+.showmore {
+    width: 150px;
+    height: 20px;
+    background-color: rgb(29, 146, 255);
+    position: absolute;
+    left: 50px;
+    bottom: 10px;
+    margin: 2px;
+}
